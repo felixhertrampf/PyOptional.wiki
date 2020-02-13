@@ -6,12 +6,12 @@ PyOptional is a rough represantation of Javas Optional in Python.
 **Using or_else()**
 ```python
 timeout: int = user_config.get_timeout()
-                     .or_else(default=100)
+                          .or_else(default=100)
 ```
 **Using if_present()**
 ```python
 is_user_birthday: bool = user.get_birthday()
-                       .if_present(lambda date: date.is_today(), default=False)
+                             .if_present(lambda date: date.is_today(), default=False)
 ```
 
 **Using the assignment expression := (Python 3.8):**
